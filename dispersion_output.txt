@@ -1,0 +1,8 @@
+five-point error 5.55e-17, fixed-point iterations 7
+whole-axis analytic contrast bound 0.563587540, grid maximum 0.500000000
+independent semicircle quadrature error 1.34e-15
+spacing       exact R1       exact R2       Lorentz R1     Lorentz R2
+1.0e-01       0.04           0              0.032208567    0.00014002
+1.0e-03       0.04           0              0.032208567    1.4361e-08
+1.0e-06       0.04           0              0.032208567    1.4362e-14
+1.0e-08       0.04           0              0.032208567    1.4362e-18

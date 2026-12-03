@@ -1,0 +1,5 @@
+6 material samples verified, including +1, -1, i and the round rim
+maximum target residual < 5e-7 (square-root corners included)
+12001 real-axis samples in the prescribed closed material cap
+324 upper-plane samples pass electromagnetic passivity and reality
+h(0) = 0.00688706 < 1/2

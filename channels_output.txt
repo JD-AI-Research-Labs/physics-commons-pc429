@@ -1,0 +1,7 @@
+Ranks at 1,i,-i: 1,2,2; two directed cut channels.
+Exterior scalar factor roots have modulus 2.89005364.
+Cardinal error 4.01e-17; sample transfer error 8.02e-17.
+4001 frequency checks: max partition error 1.11e-15; largest TX, RX, cascade norms 1.0000000000, 1.0000000000, 1.0000000000.
+Reality residual 9.64e-16; smallest strict peak margin on grid away from nodes 0.002520.
+Exact block-triangular test: A=3/5, D=4/5, C=12/25, determinant of slack zero.
+PASS
