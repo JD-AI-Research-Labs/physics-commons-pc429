@@ -1,7 +1,7 @@
 """One-dimensional Maxwell two-ports, exact-case certificates and dispersion. Stdlib."""
 import cmath
 from fractions import Fraction
-from math import asin, atan, cos, exp, pi, sin, sqrt, tan
+from math import asin, atan, cos, exp, floor, pi, sin, sqrt, tan
 
 NMAX = 2
 IDENTITY = ((1,0),(0,1))
@@ -48,7 +48,7 @@ def inverse_monotone(fun,low,high,tolerance=1e-13):
             low=mid
         else:
             high=mid
-    return (low+high)/2
+    return low
 
 
 def semicircle(u,h):
@@ -86,7 +86,7 @@ def main():
     second_lower=(1.5*pi-eta)/(float(k2)*NMAX)
     joint_lower=(2.5*pi-eta)/NMAX
     assert first_upper<second_lower and joint_lower>pi*float(second)
-    print(f"Lossless tolerance |delta S_ij|<={sigma}: first-window end {first_upper:.8f}, second-window start {second_lower:.8f}, L_joint >= {joint_lower:.8f}")
+    print(f"Lossless tolerance |delta S_ij|<={sigma}: first-window end {first_upper:.8f}, second-window start {second_lower:.8f}, L_joint >= {floor(joint_lower*10**8)/10**8:.8f}")
     for m in (1,10,100,1000,10000):
         ratio=Fraction(4*m+3,4*m+1)
         frequency=float(ratio)
@@ -97,7 +97,7 @@ def main():
         err=max(discrepancy(scattering(transfer(k,[(witness,2)])),target(sign))
                 for k,sign in ((k1,1),(frequency,-1)))
         assert err<1e-10
-        print(f"nondispersive m={m:5d}, k2/k1={ratio}, separation bound L>={bound:.8f}, witness L={witness:.6f}")
+        print(f"nondispersive m={m:5d}, k2/k1={ratio}, separation bound L>={floor(bound*10**8)/10**8:.8f}, witness L={witness:.6f}")
     # Causal dispersion with uniform global contrast. Five full turns in each pad.
     length=(Fraction(1,4)+Fraction(50,9))*pi
     for r in (1.001,1.01,1.04,1.08):

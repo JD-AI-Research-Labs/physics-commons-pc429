@@ -31,7 +31,7 @@ def main():
     individual = math.pi / 4
     assert abs(slab_reflection(2, k1, individual) + 0.6) < 1e-14
     assert slab_reflection(1, k1, individual) == 0
-    print(f"individual maximum is at most {individual:.9f}")
+    print(f"individual maximum is at most pi/4 (approximately {individual:.9f})")
     for m in (10, 100, 1000):
         k2 = k1 * (2 * m + 2) / (2 * m + 1)
         shared = (2 * m + 1) * math.pi / 4
@@ -39,8 +39,8 @@ def main():
         assert abs(slab_reflection(2, k1, shared) + 0.6) < 1e-10
         assert abs(slab_reflection(2, k2, shared)) < 1e-10
         assert individual < bound < shared
-        print(f"m={m:4d}, common lower bound={bound:.9f}, "
-              f"feasible thickness={shared:.9f}")
+        print(f"m={m:4d}, common lower bound={math.floor(bound*10**9)/10**9:.9f}, "
+              f"feasible thickness={(2*m+1)}*pi/4 (approximately {shared:.9f})")
 
 
 if __name__ == "__main__":

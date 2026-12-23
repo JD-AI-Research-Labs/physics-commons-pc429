@@ -1,4 +1,4 @@
-individual maximum is at most 0.785398163
-m=  10, common lower bound=0.923091712, feasible thickness=16.493361431
-m= 100, common lower bound=1.960870924, feasible thickness=157.865030843
-m=1000, common lower bound=3.178986868, feasible thickness=1571.581724958
+individual maximum is at most pi/4 (approximately 0.785398163)
+m=  10, common lower bound=0.923091712, feasible thickness=21*pi/4 (approximately 16.493361431)
+m= 100, common lower bound=1.960870923, feasible thickness=201*pi/4 (approximately 157.865030843)
+m=1000, common lower bound=3.178986867, feasible thickness=2001*pi/4 (approximately 1571.581724958)

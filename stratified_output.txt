@@ -1,8 +1,8 @@
 Exact thicknesses divided by pi: L1=1/4, L2=15/28, L_joint=5/4; ratio=7/3
-Lossless tolerance |delta S_ij|<=0.001: first-window end 1.57373383, second-window start 1.68089786, L_joint >= 3.92405334
-nondispersive m=    1, k2/k1=7/5, separation bound L>=0.93582560, witness L=3.926991
+Lossless tolerance |delta S_ij|<=0.001: first-window end 1.57373383, second-window start 1.68089786, L_joint >= 3.92405333
+nondispersive m=    1, k2/k1=7/5, separation bound L>=0.93582559, witness L=3.926991
 nondispersive m=   10, k2/k1=43/41, separation bound L>=2.61691645, witness L=32.201325
-nondispersive m=  100, k2/k1=403/401, separation bound L>=4.91906138, witness L=314.944664
+nondispersive m=  100, k2/k1=403/401, separation bound L>=4.91906137, witness L=314.944664
 nondispersive m= 1000, k2/k1=4003/4001, separation bound L>=7.45299052, witness L=3142.378052
 nondispersive m=10000, k2/k1=40003/40001, separation bound L>=10.11837358, witness L=31416.711934
 bounded causal profiles k2/k1=1.001: pad indices 1.80000000, 1.97575312, common L=18.23869068, two-port residual 1.19e-15

@@ -29,4 +29,4 @@ python3 -I verify_stratified.py
 
 [Netzwerk-Ausgabe](channels_output.txt) · [Materialgrenze](material_output.txt) · [Dielektrischer Film](dispersion_output.txt) · [Reflexionsschranke](reflection_output.txt) · [Exakte Schichtdicke](stratified_output.txt) · [Arbeitsprotokoll](log.md)
 
-Der Katalog sieht Expertenbegutachtung vor. Eine offizielle Entscheidung liegt für diesen lokalen Beitrag noch aus.
+Physics Commons führt [Beitrag #115](https://github.com/OpenRSI-Foundation/physics-commons/issues/115) am 23. Dezember 2026 mit dem Status **AI-checked**. Für einen abgegrenzten Teil der Aufgabe gibt es inzwischen ein Prüfprogramm. Der Status bezieht sich auf die eingereichte Fassung.
